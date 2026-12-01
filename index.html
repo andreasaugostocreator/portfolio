@@ -354,6 +354,7 @@ dl.credits dd { margin: 0; font-weight: 600; }
 .film-card.wip .film-frame { cursor: zoom-in; }
 .wip-badge { position: absolute; left: 0; bottom: 0; background: var(--signal); color: var(--on-signal); font: 500 13px var(--font-mono); letter-spacing: .06em; text-transform: uppercase; padding: 12px 18px; }
 .stills { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 10px; margin-top: 14px; grid-column: 1 / -1; }
+.film-card:not(.wip) .still { aspect-ratio: 16 / 9; }
 .still { padding: 0; border: 0; background: #000; cursor: zoom-in; aspect-ratio: 4 / 3; overflow: hidden; }
 .still img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s ease, opacity .3s; opacity: .92; }
 .still:hover img, .still:focus-visible img { transform: scale(1.04); opacity: 1; }
@@ -569,6 +570,13 @@ dialog.reel .player video { max-height: calc(88vh - 92px); }
             <dt data-hu="Szereplők" data-en="Cast">Szereplők</dt><dd>Ágoston Károly, „Pali"</dd>
           </dl>
         </div>
+        <div class="stills" aria-label="Stillek a filmből">
+          <button class="still" type="button" data-full="media/kalvini-stills/k01.webp"><img src="media/kalvini-stills/t01.webp" alt="Still a Kálvini szar című filmből" width="480" height="270" loading="lazy" decoding="async"></button>
+          <button class="still" type="button" data-full="media/kalvini-stills/k02.webp"><img src="media/kalvini-stills/t02.webp" alt="Still a Kálvini szar című filmből" width="480" height="270" loading="lazy" decoding="async"></button>
+          <button class="still" type="button" data-full="media/kalvini-stills/k03.webp"><img src="media/kalvini-stills/t03.webp" alt="Still a Kálvini szar című filmből" width="480" height="270" loading="lazy" decoding="async"></button>
+          <button class="still" type="button" data-full="media/kalvini-stills/k04.webp"><img src="media/kalvini-stills/t04.webp" alt="Still a Kálvini szar című filmből" width="480" height="270" loading="lazy" decoding="async"></button>
+          <button class="still" type="button" data-full="media/kalvini-stills/k05.webp"><img src="media/kalvini-stills/t05.webp" alt="Still a Kálvini szar című filmből" width="480" height="270" loading="lazy" decoding="async"></button>
+          </div>
       </div>
       <div class="film-card wip">
         <button class="film-frame" type="button" data-full="media/kapaszkodni/k03.webp" aria-label="Kapaszkodni – still megnyitása">
