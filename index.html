@@ -259,6 +259,8 @@ a { color: var(--signal); }
 /* sections */
 section.block { padding-block: clamp(56px, 8vw, 120px) clamp(72px, 10vw, 150px); }
 section#reels { padding-top: 0; }
+section#reels, section#film { scroll-margin-top: calc(80px + env(safe-area-inset-top, 0px)); } /* no top padding, so keep the heading clear of the sticky bar */
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 .sec-head { display: flex; justify-content: space-between; align-items: end; gap: 16px; flex-wrap: wrap; margin-bottom: clamp(28px, 3.5vw, 48px); padding-bottom: 14px; border-bottom: 1px solid var(--ink); }
 .sec-head h2 { min-width: 0; overflow-wrap: anywhere; font-size: clamp(24px, min(5.4vw, 7cqi), 64px); font-weight: 800; letter-spacing: -.035em; line-height: .95; }
 
@@ -456,6 +458,7 @@ dialog::backdrop { background: transparent; }
   <div class="wrap">
     <nav>
       <a href="#reels" data-hu="Short-form" data-en="Short-form">Short-form</a>
+      <a href="#film" data-hu="Rövidfilmek" data-en="Short films">Rövidfilmek</a>
       <a href="#tools" data-hu="Munkafolyamat" data-en="Workflow">Munkafolyamat</a>
       <a href="#cv" data-hu="Önéletrajz" data-en="CV">Önéletrajz</a>
       <a href="#contact" data-hu="Kapcsolat" data-en="Contact">Kapcsolat</a>
@@ -492,7 +495,7 @@ dialog::backdrop { background: transparent; }
   <section class="block" id="film">
     <div class="wrap">
       <div class="sec-head">
-        <h2 data-hu="Rövidfilm" data-en="Short film">Rövidfilm</h2>
+        <h2 data-hu="Rövidfilmek" data-en="Short films">Rövidfilmek</h2>
         <span class="eyebrow">2026</span>
       </div>
       <div class="film-card">
